@@ -13,6 +13,8 @@ backend/.pytest_cache/
 .coverage
 htmlcov/
 .aider*
+.cache/
+.continue/
 dermcareai/
 .idea/
 .vscode/
