@@ -1,0 +1,3 @@
+[submodule "tools/elephant-goldfish"]
+	path = tools/elephant-goldfish
+	url = https://github.com/google/elephant-goldfish-model.git
