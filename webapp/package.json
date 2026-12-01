@@ -48,7 +48,7 @@
   },
   "overrides": {
     "@grpc/grpc-js": "1.14.5",
-    "glob": "^14.0.4",
+    "glob": "^14.0.7",
     "minimatch": "^11.0.5"
   }
 }
